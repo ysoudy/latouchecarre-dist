@@ -13,12 +13,9 @@ Tout est dans la section **[Releases](https://github.com/ysoudy/latouchecarre-di
 
 **Configuration minimale** : Windows 10 / 11 (64 bits), ~6 Go libres pour les modèles IA (téléchargés au premier lancement).
 
-## À propos de ce dépôt
-
-Ce dépôt **ne contient pas le code source** de l'application — La Touche Carré est un logiciel propriétaire. Il sert uniquement de canal de distribution publique : chaque version est publiée ici comme **Release**, ce qui permet à votre navigateur d'avoir confiance dans le fichier téléchargé (le domaine `github.com` est reconnu, contrairement à un téléchargement direct depuis un nouveau site).
-
 ## Signalement de bug, idées, support
 
+- Forum : <https://latouchecarre.fr/forum/>
 - Site web : <https://latouchecarre.fr/signaler-bug>
 - Contact : <https://latouchecarre.fr/contact>
 
